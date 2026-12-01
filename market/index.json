@@ -1,0 +1,40 @@
+{
+    "format":  1,
+    "title":  {
+                  "en":  "Helen\u0027s DSH plugins",
+                  "zh":  "Helen 的 DSH 插件"
+              },
+    "plugins":  [
+                    {
+                        "name":  "dsh-bili-kb",
+                        "title":  {
+                                      "en":  "Bilibili video knowledge base",
+                                      "zh":  "B站视频知识库"
+                                  },
+                        "description":  {
+                                            "en":  "Turn a Bilibili creator\u0027s videos into a local searchable knowledge base.",
+                                            "zh":  "把 B 站 UP 主的全部视频批量转成可检索的文字库，并长期自动跟进更新。"
+                                        },
+                        "icon":  "icons/bili-kb.svg",
+                        "author":  "jiemixi",
+                        "homepage":  "https://github.com/jiemixi/dsh-bili-kb#readme",
+                        "repository":  {
+                                           "url":  "https://github.com/jiemixi/dsh-bili-kb"
+                                       },
+                        "versions":  [
+                                         {
+                                             "version":  "0.1.0",
+                                             "publishTimestamp":  1796154731,
+                                             "source":  {
+                                                            "type":  "git",
+                                                            "url":  "https://github.com/jiemixi/dsh-bili-kb",
+                                                            "commit":  "eefb83b74281dcd09c3549cb356e11c83eee0478"
+                                                        },
+                                             "engines":  {
+                                                             "dsh":  "\u003e=0.2.0"
+                                                         }
+                                         }
+                                     ]
+                    }
+                ]
+}
