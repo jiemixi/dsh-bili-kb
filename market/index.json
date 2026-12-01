@@ -24,11 +24,11 @@
                         "versions":  [
                                          {
                                              "version":  "0.1.0",
-                                             "publishTimestamp":  1796154731,
+                                             "publishTimestamp":  1796155021,
                                              "source":  {
                                                             "type":  "git",
                                                             "url":  "https://github.com/jiemixi/dsh-bili-kb",
-                                                            "commit":  "eefb83b74281dcd09c3549cb356e11c83eee0478"
+                                                            "commit":  "cd5c860ff345bbd63f487d1cb9776fcd5aee67bf"
                                                         },
                                              "engines":  {
                                                              "dsh":  "\u003e=0.2.0"
