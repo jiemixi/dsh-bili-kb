@@ -1,7 +1,6 @@
 {
-  "name": "@local/bili-kb",
+  "name": "dsh-bili-kb",
   "version": "0.1.0",
-  "private": true,
   "type": "module",
   "description": "Turn Bilibili creator videos into a local, searchable text knowledge base.",
   "exports": {
@@ -22,5 +21,13 @@
     "icon.svg",
     "assets",
     "安装说明.md"
-  ]
+  ],
+  "keywords": [
+    "dsh",
+    "bilibili",
+    "knowledge-base",
+    "whisper",
+    "asr"
+  ],
+  "license": "MIT"
 }

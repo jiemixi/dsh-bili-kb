@@ -1,4 +1,4 @@
 - insert:
     - id: bili-kb
-      name: '@local/bili-kb'
+      name: 'dsh-bili-kb'
       config: {}
