@@ -1,0 +1,4 @@
+- insert:
+    - id: bili-kb
+      name: '@local/bili-kb'
+      config: {}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Bilibili video knowledge base",
+    "description": "Downloads a creator's videos as audio, transcribes them locally, and writes Markdown documents you can import into a knowledge base.",
+    "detail": "docs/DETAIL.md"
+  }
+}

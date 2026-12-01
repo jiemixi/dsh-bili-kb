@@ -1,0 +1,26 @@
+{
+  "name": "@local/bili-kb",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Turn Bilibili creator videos into a local, searchable text knowledge base.",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "assets",
+    "安装说明.md"
+  ]
+}

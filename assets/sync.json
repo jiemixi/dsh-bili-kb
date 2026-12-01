@@ -1,0 +1,12 @@
+{
+  "creators": [
+    {
+      "name": "AliAbdaal",
+      "mid": "3546581580122806",
+      "kb": "AliAbdaal"
+    }
+  ],
+  "device": "cuda",
+  "computeType": "float16",
+  "threads": 8
+}

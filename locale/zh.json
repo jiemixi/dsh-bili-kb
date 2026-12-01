@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "B站视频知识库",
+    "description": "把一个 UP 主的视频批量转成文字稿：下载音频、本地转写、质量自检，产出可导入知识库的 Markdown。",
+    "detail": "docs/DETAIL.md"
+  }
+}

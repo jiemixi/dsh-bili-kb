@@ -1,0 +1,16 @@
+﻿# 运行数据与隐私
+bili-kb/
+venv/
+models/
+*.m4a
+*.mp4
+*.jsonl
+cookies*.txt
+同步报告.txt
+logs/
+__pycache__/
+*.pyc
+
+# 系统
+.DS_Store
+Thumbs.db
